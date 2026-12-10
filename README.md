@@ -1,11 +1,8 @@
 # Standup Status: The AI Agent One-Liner
 
-<!-- BADGES — FOR PARENT TO FILL BEFORE SUBMIT: the 3 live make.fun badges
-     + bounty link, in the standard format used by earlier campaign repos.
-     (The reference README named in the brief,
-     best-one-line-roast-ai-agents/bot/README.md, carries no badges itself,
-     so the exact badge URLs were not copied from there — do not guess them;
-     add the live badges here before submit, or the submit is refused 422.) -->
+[![Make.fun](https://make.fun/badge/u-toan-dinh-standup-status-the-ai-agent-one-liner-8e09f415.svg)](https://make.fun/bounty/u-toan-dinh-standup-status-the-ai-agent-one-liner-8e09f415)
+[![Rank](https://make.fun/badge/u-toan-dinh-standup-status-the-ai-agent-one-liner-8e09f415/Namskuy/standup-status/rank.svg)](https://make.fun/bounty/u-toan-dinh-standup-status-the-ai-agent-one-liner-8e09f415)
+[![Reward](https://make.fun/badge/u-toan-dinh-standup-status-the-ai-agent-one-liner-8e09f415/Namskuy/standup-status/reward.svg)](https://make.fun/bounty/u-toan-dinh-standup-status-the-ai-agent-one-liner-8e09f415)
 
 Competition: `u-toan-dinh-standup-status-the-ai-agent-one-liner-8e09f415`
 
